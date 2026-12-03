@@ -1,6 +1,6 @@
 # EmbedKit - Embedded C Utility Library
 
-**Author:** <Your Full Name>
+**Author:** Dnyaneshwar More
 
 ## Modules
 - `uart_parser.c` - Byte-driven UART frame parser (state machine, XOR checksum, inter-byte timeout).
